@@ -18,6 +18,6 @@ import { RolesGuard } from './guards/role.guard';
     }),
   ],
   controllers: [AuthController],
-  providers: [AuthService, JwtService, JwtStrategy, RolesGuard],
+  providers: [AuthService, JwtStrategy, RolesGuard],
 })
 export class AuthModule {}
