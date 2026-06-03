@@ -15,7 +15,9 @@ import { UpdateGerbongDto } from './dto/update-gerbong.dto';
 import { JwtAuthGuard } from 'src/auth/guards/jwt-auth.guard';
 import { RolesGuard } from 'src/auth/guards/role.guard';
 import { Role } from 'src/auth/decorators/role.decorator';
+import { ApiBearerAuth } from '@nestjs/swagger';
 
+@ApiBearerAuth()
 @Controller('gerbong')
 export class GerbongController {
   constructor(private readonly gerbongService: GerbongService) {}

@@ -15,7 +15,9 @@ import { UpdatePetugasDto } from './dto/update-petugas.dto';
 import { JwtAuthGuard } from 'src/auth/guards/jwt-auth.guard';
 import { Role } from 'src/auth/decorators/role.decorator';
 import { RolesGuard } from 'src/auth/guards/role.guard';
+import { ApiBearerAuth } from '@nestjs/swagger';
 
+@ApiBearerAuth()
 @Controller('petugas')
 export class PetugasController {
   constructor(private readonly petugasService: PetugasService) {}
